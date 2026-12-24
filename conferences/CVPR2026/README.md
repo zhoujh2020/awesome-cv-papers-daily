@@ -1,6 +1,6 @@
 # CVPR 2026 论文和代码合集
 
-共 4042 篇, 其中 268 篇有代码链接。最后检查: 2026-12-24 09:36
+共 4042 篇, 其中 276 篇有代码链接。最后检查: 2026-12-24 16:18
 
 > 欢迎提交 issue 分享论文和代码链接。完整精读与每日精选见仓库首页。
 
@@ -188,7 +188,7 @@
 **An RecoverMark Robust Watermarking for Localization and Recovery of Manipulated Faces**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/An_RecoverMark_Robust_Watermarking_for_Localization_and_Recovery_of_Manipulated_Faces_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/haonanAN309/CVPR-2026-Official-Implementation-RecoverMark
 
 **An Sketch2CT Multimodal Diffusion for Structure-Aware 3D Medical Volume Generation**
 
@@ -3128,7 +3128,7 @@
 **Fu FunFact Building Probabilistic Functional 3D Scene Graphs via Factor-Graph Reasoning**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Fu_FunFact_Building_Probabilistic_Functional_3D_Scene_Graphs_via_Factor-Graph_Reasoning_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/leggedrobotics/funfact-scenegraph
 
 **Fu MergeVLA Cross-Skill Model Merging Toward a Generalist Vision-Language-Action Agent**
 
@@ -4228,7 +4228,7 @@
 **He EMGauss Continuous Slice-to-3D Reconstruction via Dynamic Gaussian Modeling in Volume**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/He_EMGauss_Continuous_Slice-to-3D_Reconstruction_via_Dynamic_Gaussian_Modeling_in_Volume_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/raynehe/EMGauss
 
 **He Enhance-then-Balance Modality Collaboration for Robust Multimodal Sentiment Analysis**
 
@@ -4588,7 +4588,7 @@
 **Hu EasyOmnimatte Taming Pretrained Inpainting Diffusion Models for End-to-End Video Layered**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Hu_EasyOmnimatte_Taming_Pretrained_Inpainting_Diffusion_Models_for_End-to-End_Video_Layered_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/GVCLab/EasyOmnimatte
 
 **Hu FB-CLIP Fine-Grained Zero-Shot Anomaly Detection with Foreground-Background Disentanglement**
 
@@ -4608,7 +4608,7 @@
 **Hu G2VLM Geometry Grounded Vision Language Model with Unified 3D Reconstruction**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Hu_G2VLM_Geometry_Grounded_Vision_Language_Model_with_Unified_3D_Reconstruction_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/Sage-PhysicalAI/G2VLM
 
 **Hu Garments2Look A Multi-Reference Dataset for High-Fidelity Outfit-Level Virtual Try-On with**
 
@@ -7243,7 +7243,7 @@
 **Li ConeSep Cone-based Robust Noise-Unlearning Compositional Network for Composed Image Retrieval**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Li_ConeSep_Cone-based_Robust_Noise-Unlearning_Compositional_Network_for_Composed_Image_Retrieval_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/iLearn-Lab/CVPR26-ConeSep
 
 **Li ConsisVLA-4D Advancing Spatiotemporal Consistency in Efficient 3D-Perception and 4D-Reasoning for**
 
@@ -7313,7 +7313,7 @@
 **Li DeepAlign Mitigating Modality Conflict through Modality-Specific Alignment**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Li_DeepAlign_Mitigating_Modality_Conflict_through_Modality-Specific_Alignment_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/Galer623/DeepAlign
 
 **Li DeepScan A Training-Free Framework for Visually Grounded Reasoning in Large**
 
@@ -7763,7 +7763,7 @@
 **Li Model Merging in the Essential Subspace**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Li_Model_Merging_in_the_Essential_Subspace_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/kiddo127/ESM
 
 **Li Models as Lego Builders Assembling Malice from Benign Blocks via**
 
