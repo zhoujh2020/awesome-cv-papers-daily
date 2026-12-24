@@ -1,6 +1,6 @@
 # CVPR 2026 论文和代码合集
 
-共 4042 篇, 其中 276 篇有代码链接。最后检查: 2026-12-24 16:18
+共 4042 篇, 其中 279 篇有代码链接。最后检查: 2026-12-24 22:29
 
 > 欢迎提交 issue 分享论文和代码链接。完整精读与每日精选见仓库首页。
 
@@ -8118,7 +8118,7 @@
 **Li Taming Sampling Perturbations with Variance Expansion Loss for Latent Diffusion**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Li_Taming_Sampling_Perturbations_with_Variance_Expansion_Loss_for_Latent_Diffusion_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/CVL-UESTC/VE-Loss
 
 **Li Token Reduction via Local and Global Contexts Optimization for Efficient**
 
@@ -9873,7 +9873,7 @@
 **Ma GIFT Global Irreplaceability Frame Targeting for Efficient Video Understanding**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Ma_GIFT_Global_Irreplaceability_Frame_Targeting_for_Efficient_Video_Understanding_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/ylnxxts/GIFT
 
 **Ma Gaussian-Mixture Latent Flow for Stochastic 3D Human Motion Prediction**
 
@@ -16463,7 +16463,7 @@
 **Xu WOD-E2E Waymo Open Dataset for End-to-End Driving in Challenging Long-tail**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Xu_WOD-E2E_Waymo_Open_Dataset_for_End-to-End_Driving_in_Challenging_Long-tail_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/ZahraRezaee11/waymo-e2e-driving
 
 **Xue Event-Based Motion Deblurring Using Task-Oriented 3D Gaussian Event Representations**
 
