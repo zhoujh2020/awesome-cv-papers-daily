@@ -1,6 +1,6 @@
 # CVPR 2026 论文和代码合集
 
-共 4042 篇, 其中 279 篇有代码链接。最后检查: 2026-12-24 22:29
+共 4042 篇, 其中 286 篇有代码链接。最后检查: 2026-12-25 04:42
 
 > 欢迎提交 issue 分享论文和代码链接。完整精读与每日精选见仓库首页。
 
@@ -2578,7 +2578,7 @@
 **Du SparseWorld-TC Trajectory-Conditioned Sparse Occupancy World Model**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Du_SparseWorld-TC_Trajectory-Conditioned_Sparse_Occupancy_World_Model_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/MrPicklesGG/SparseWorld-TC
 
 **Du TSTM Temporal Segmentation for Task-relevant Mask in Visual Reinforcement Learning**
 
@@ -3143,7 +3143,7 @@
 **Fu PET-DINO Unifying Visual Cues into Grounding DINO with Prompt-Enriched Training**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Fu_PET-DINO_Unifying_Visual_Cues_into_Grounding_DINO_with_Prompt-Enriched_Training_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/fuweifuvtoo/PET_DINO
 
 **Fu Plenoptic Video Generation**
 
@@ -7193,7 +7193,7 @@
 **Li Bridging the 2D-3D Gap A Hierarchical Semantic-Geometric Map for Vision**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Li_Bridging_the_2D-3D_Gap_A_Hierarchical_Semantic-Geometric_Map_for_Vision_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/Teacher-Tom/HSGM_public
 
 **Li CDICS Delving Into Fine-Grained Attribute for In-Context Segmentation via Compositional**
 
@@ -8178,7 +8178,7 @@
 **Li TransPrune Token Transition Pruning for Efficient Large Vision-Language Model**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Li_TransPrune_Token_Transition_Pruning_for_Efficient_Large_Vision-Language_Model_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/liaolea/TransPrune
 
 **Li Transform to Transfer Boosting Adversarial Attack Transferability on Vision-Language Pre-training**
 
@@ -8193,7 +8193,7 @@
 **Li Turning Pre-Trained Vision Transformers into End-to-End Histopathology Whole Slide Image**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Li_Turning_Pre-Trained_Vision_Transformers_into_End-to-End_Histopathology_Whole_Slide_Image_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/WonderLandxD/E2E-ViT
 
 **Li UARE A Unified Vision-Language Model for Image Quality Assessment Restoration**
 
@@ -11498,7 +11498,7 @@
 **Qi Towards Balanced Multi-Modal Learning in 3D Human Pose Estimation**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Qi_Towards_Balanced_Multi-Modal_Learning_in_3D_Human_Pose_Estimation_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/MICLAB-BUPT/AWC
 
 **Qi When Transformers Meet Mamba A Hybrid Transformer-Mamba Network for Video**
 
@@ -15353,7 +15353,7 @@
 **Wu InstantRetouch Efficient and High-Fidelity Instruction-Guided Image Retouching with Bilateral Space**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Wu_InstantRetouch_Efficient_and_High-Fidelity_Instruction-Guided_Image_Retouching_with_Bilateral_Space_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/OpenImagingLab/InstantRetouch
 
 **Wu JRM Joint Reconstruction Model for Multiple Objects without Alignment**
 
