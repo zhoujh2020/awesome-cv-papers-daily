@@ -1,6 +1,6 @@
 # CVPR 2026 论文和代码合集
 
-共 4042 篇, 其中 296 篇有代码链接。最后检查: 2026-12-25 17:10
+共 4042 篇, 其中 299 篇有代码链接。最后检查: 2026-12-25 23:22
 
 > 欢迎提交 issue 分享论文和代码链接。完整精读与每日精选见仓库首页。
 
@@ -4288,7 +4288,7 @@
 **He NG-GS NeRF-guided 3D Gaussian Splatting Segmentation**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/He_NG-GS_NeRF-guided_3D_Gaussian_Splatting_Segmentation_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/BJTU-KD3D/NG-GS
 
 **He Neighbor GRPO Contrastive ODE Policy Optimization Aligns Flow Models**
 
@@ -15208,7 +15208,7 @@
 **Wu 4DSurf High-Fidelity Dynamic Scene Surface Reconstruction**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Wu_4DSurf_High-Fidelity_Dynamic_Scene_Surface_Reconstruction_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/RyansLearning/4DSurf
 
 **Wu AffordGrasp Cross-Modal Diffusion for Affordance-Aware Grasp Synthesis**
 
@@ -17353,7 +17353,7 @@
 **Ye UltraFlux Data-Model Co-Design for High-quality Native 4K Text-to-Image Generation across**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Ye_UltraFlux_Data-Model_Co-Design_for_High-quality_Native_4K_Text-to-Image_Generation_across_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/W2GenAI-Lab/UltraFlux
 
 **Ye UnicEdit-10M A Dataset and Benchmark Breaking the Scale-Quality Barrier via**
 
