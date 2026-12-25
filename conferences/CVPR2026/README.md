@@ -1,6 +1,6 @@
 # CVPR 2026 论文和代码合集
 
-共 4042 篇, 其中 292 篇有代码链接。最后检查: 2026-12-25 10:55
+共 4042 篇, 其中 296 篇有代码链接。最后检查: 2026-12-25 17:10
 
 > 欢迎提交 issue 分享论文和代码链接。完整精读与每日精选见仓库首页。
 
@@ -8013,7 +8013,7 @@
 **Li SPREAD Spatial-Physical REasoning via geometry Aware Diffusion**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Li_SPREAD_Spatial-Physical_REasoning_via_geometry_Aware_Diffusion_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/L-avenir/SPREAD
 
 **Li STAR-R1 Multi-View Spatial TrAnsformation Reasoning by Reinforcing Multimodal LLMs**
 
@@ -8048,7 +8048,7 @@
 **Li Shedding Light on VLN Robustness A Black-box Framework for Indoor**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Li_Shedding_Light_on_VLN_Robustness_A_Black-box_Framework_for_Indoor_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/LiChenyang0820/ILA4VLN
 
 **Li SketchFaceGS Real-Time Sketch-Driven Face Editing and Generation with Gaussian Splatting**
 
@@ -9883,7 +9883,7 @@
 **Ma Group Editing Edit Multiple Images in One Go**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Ma_Group_Editing_Edit_Multiple_Images_in_One_Go_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020
 
 **Ma Learned Image Compression via Sparse Attention and Adaptive Frequency**
 
@@ -15323,7 +15323,7 @@
 **Wu GS-ASM 2DGS-Supervised Active Stereo Matching**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Wu_GS-ASM_2DGS-Supervised_Active_Stereo_Matching_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/zhenglingwu2001/GSASM
 
 **Wu Geometry-Aligned and Anomaly-Aware Reconstruction for 3D Anomaly Detection**
 
