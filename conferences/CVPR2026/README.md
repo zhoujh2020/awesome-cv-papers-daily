@@ -1,6 +1,6 @@
 # CVPR 2026 论文和代码合集
 
-共 4042 篇, 其中 286 篇有代码链接。最后检查: 2026-12-25 04:42
+共 4042 篇, 其中 292 篇有代码链接。最后检查: 2026-12-25 10:55
 
 > 欢迎提交 issue 分享论文和代码链接。完整精读与每日精选见仓库首页。
 
@@ -4688,7 +4688,7 @@
 **Hu SGAD-SLAM Splatting Gaussians at Adjusted Depth for Better Radiance Fields**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Hu_SGAD-SLAM_Splatting_Gaussians_at_Adjusted_Depth_for_Better_Radiance_Fields_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/MachinePerceptionLab/SGAD-SLAM
 
 **Hu SOTA Self-adaptive Optimal Transport for Zero-Shot Classification with Multiple Foundation**
 
@@ -7518,7 +7518,7 @@
 **Li FrankenMotion Part-level Human Motion Generation and Composition**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Li_FrankenMotion_Part-level_Human_Motion_Generation_and_Composition_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/Coral79/FrankenMotion-Code
 
 **Li Functional Mean Flow in Hilbert Space**
 
@@ -9558,7 +9558,7 @@
 **Lu Spatio-Temporal Conditional Denoising Transformer for Modality-Missing RGBT Tracking**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Lu_Spatio-Temporal_Conditional_Denoising_Transformer_for_Modality-Missing_RGBT_Tracking_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/Multi-Modality-Tracking/SCDT-CVPR2026
 
 **Lu Text-guided Feature Disentanglement for Cross-modal Gait Recognition**
 
@@ -12688,7 +12688,7 @@
 **Si Revisiting Sparsity Constraint Under High-Rank Property in Partial Multi-Label Learning**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Si_Revisiting_Sparsity_Constraint_Under_High-Rank_Property_in_Partial_Multi-Label_Learning_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/cuiyidan0514/Schirn
 
 **Siddiqui ShapeR Robust Conditional 3D Shape Generation from Casual Captures**
 
@@ -17678,7 +17678,7 @@
 **Yu OmniFood8K Single-Image Nutrition Estimation via Hierarchical Frequency-Aligned Fusion**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Yu_OmniFood8K_Single-Image_Nutrition_Estimation_via_Hierarchical_Frequency-Aligned_Fusion_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/yudongjian/OmniFood8K-food
 
 **Yu PRISM Prototype-based Reasoning with Inter-modal Semantic Mining for Interpretable Image**
 
@@ -17728,7 +17728,7 @@
 **Yu SkyReels-Text Fine-Grained Font-Controllable Text Editing for Poster Design**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Yu_SkyReels-Text_Fine-Grained_Font-Controllable_Text_Editing_for_Poster_Design_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/SkyworkAI/SkyReels-Text
 
 **Yu Spatial-Frequency Collaborative Learning for Occluded Visible-Infrared Person Re-Identification**
 
