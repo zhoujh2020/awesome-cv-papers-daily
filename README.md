@@ -8,22 +8,22 @@
 
 | 会议 | 当前阶段 | 截稿日期 | 通知日期 | 会议日期 | 论文数 | 代码链接覆盖率 | 最后更新时间 |
 |---|---|---|---|---|---|---|---|
-| [AAAI 2026](conferences/AAAI2026/README.md) | 待确认 |  |  |  | 0 | 0% | 2026-12-25 23:27 |
-| [AAAI 2025](conferences/AAAI2025/README.md) | 待确认 |  |  |  | 0 | 0% | 2026-12-25 23:27 |
-| [CVPR 2026](conferences/CVPR2026/README.md) | 论文集已上线 |  |  | June 20–24, 2027 | 4042 | 7% | 2026-12-25 23:22 |
-| [CVPR 2025](conferences/CVPR2025/README.md) | 论文集已上线 |  |  | June 20–24, 2027 | 2871 | 9% | 2026-12-25 23:24 |
-| [ECCV 2026](conferences/ECCV2026/README.md) | 待确认 |  |  |  | 0 | 0% | 2026-12-25 23:26 |
-| [ECCV 2025](conferences/ECCV2025/README.md) | 待确认 |  |  |  | 0 | 0% | 2026-12-25 23:26 |
-| [ICCV 2026](conferences/ICCV2026/README.md) | 待确认 |  |  |  | 0 | 0% | 2026-12-25 23:25 |
-| [ICCV 2025](conferences/ICCV2025/README.md) | 论文集已上线 |  |  |  | 2701 | 10% | 2026-12-25 23:26 |
-| [ICLR 2026](conferences/ICLR2026/README.md) | 待确认 |  |  |  | 0 | 0% | 2026-12-25 23:27 |
-| [ICLR 2025](conferences/ICLR2025/README.md) | 待确认 |  |  |  | 0 | 0% | 2026-12-25 23:27 |
-| [ICML 2026](conferences/ICML2026/README.md) | 评审中 | Dec 15, 2026 |  |  | 0 | 0% | 2026-12-25 23:26 |
-| [ICML 2025](conferences/ICML2025/README.md) | 评审中 | Dec 15, 2026 |  |  | 0 | 0% | 2026-12-25 23:27 |
-| [IJCAI 2026](conferences/IJCAI2026/README.md) | 待确认 |  |  |  | 0 | 0% | 2026-12-25 23:27 |
-| [IJCAI 2025](conferences/IJCAI2025/README.md) | 待确认 |  |  |  | 0 | 0% | 2026-12-25 23:27 |
-| [NeurIPS 2026](conferences/NeurIPS2026/README.md) | 待确认 |  |  | Dec 13, 2026 | 0 | 0% | 2026-12-25 23:26 |
-| [NeurIPS 2025](conferences/NeurIPS2025/README.md) | 待确认 |  |  | Dec 13, 2026 | 0 | 0% | 2026-12-25 23:26 |
+| [AAAI 2026](conferences/AAAI2026/README.md) | 待确认 |  |  |  | 0 | 0% | 2026-12-26 05:34 |
+| [AAAI 2025](conferences/AAAI2025/README.md) | 待确认 |  |  |  | 0 | 0% | 2026-12-26 05:34 |
+| [CVPR 2026](conferences/CVPR2026/README.md) | 论文集已上线 |  |  | June 20–24, 2027 | 4042 | 7% | 2026-12-26 05:33 |
+| [CVPR 2025](conferences/CVPR2025/README.md) | 论文集已上线 |  |  | June 20–24, 2027 | 2871 | 9% | 2026-12-26 05:33 |
+| [ECCV 2026](conferences/ECCV2026/README.md) | 待确认 |  |  |  | 0 | 0% | 2026-12-26 05:33 |
+| [ECCV 2025](conferences/ECCV2025/README.md) | 待确认 |  |  |  | 0 | 0% | 2026-12-26 05:33 |
+| [ICCV 2026](conferences/ICCV2026/README.md) | 待确认 |  |  |  | 0 | 0% | 2026-12-26 05:33 |
+| [ICCV 2025](conferences/ICCV2025/README.md) | 论文集已上线 |  |  |  | 2701 | 10% | 2026-12-26 05:33 |
+| [ICLR 2026](conferences/ICLR2026/README.md) | 待确认 |  |  |  | 0 | 0% | 2026-12-26 05:34 |
+| [ICLR 2025](conferences/ICLR2025/README.md) | 待确认 |  |  |  | 0 | 0% | 2026-12-26 05:34 |
+| [ICML 2026](conferences/ICML2026/README.md) | 评审中 | Dec 15, 2026 |  |  | 0 | 0% | 2026-12-26 05:34 |
+| [ICML 2025](conferences/ICML2025/README.md) | 评审中 | Dec 15, 2026 |  |  | 0 | 0% | 2026-12-26 05:34 |
+| [IJCAI 2026](conferences/IJCAI2026/README.md) | 待确认 |  |  |  | 0 | 0% | 2026-12-26 05:34 |
+| [IJCAI 2025](conferences/IJCAI2025/README.md) | 待确认 |  |  |  | 0 | 0% | 2026-12-26 05:34 |
+| [NeurIPS 2026](conferences/NeurIPS2026/README.md) | 待确认 |  |  | Dec 13, 2026 | 0 | 0% | 2026-12-26 05:33 |
+| [NeurIPS 2025](conferences/NeurIPS2025/README.md) | 待确认 |  |  | Dec 13, 2026 | 0 | 0% | 2026-12-26 05:34 |
 
 ## 每日精选
 

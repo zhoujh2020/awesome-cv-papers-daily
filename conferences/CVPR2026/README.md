@@ -1,6 +1,6 @@
 # CVPR 2026 论文和代码合集
 
-共 4042 篇, 其中 299 篇有代码链接。最后检查: 2026-12-25 23:22
+共 4042 篇, 其中 303 篇有代码链接。最后检查: 2026-12-26 05:33
 
 > 欢迎提交 issue 分享论文和代码链接。完整精读与每日精选见仓库首页。
 
@@ -4253,7 +4253,7 @@
 **He GeoMotion Rethinking Motion Segmentation via Latent 4D Geometry**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/He_GeoMotion_Rethinking_Motion_Segmentation_via_Latent_4D_Geometry_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/zjutcvg/GeoMotion
 
 **He Global-Graph Guided and Local-Graph Weighted Contrastive Learning for Unified Clustering**
 
@@ -9503,7 +9503,7 @@
 **Lu Generative Point Tracking and Forecasting**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Lu_Generative_Point_Tracking_and_Forecasting_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/Charles-Lu/Generative-Point-Tracking-and-Forecasting
 
 **Lu Machine Unlearning via Adaptive Gradient Reweighting and Multi-stage Objective Optimization**
 
@@ -9938,7 +9938,7 @@
 **Ma Self-Consistency for LLM-Based Motion Trajectory Generation and Verification**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Ma_Self-Consistency_for_LLM-Based_Motion_Trajectory_Generation_and_Verification_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/jama1017/trajectory-self-consistency
 
 **Ma TANGO Text-Anchored Guided Optimization for Robust Fine-tuning Vision-Language Models under**
 
@@ -15228,7 +15228,7 @@
 **Wu Beyond Perceptual Shortcuts Causal-Inspired Debiasing Optimization for Generalizable Video Reasoning**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Beyond_Perceptual_Shortcuts_Causal-Inspired_Debiasing_Optimization_for_Generalizable_Video_Reasoning_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/falonss703/VideoThinker
 
 **Wu Boosting Visual Reprogramming for CLIP with Dual Granularity Alignment**
 
