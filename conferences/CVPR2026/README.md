@@ -1,6 +1,6 @@
 # CVPR 2026 论文和代码合集
 
-共 4042 篇, 其中 303 篇有代码链接。最后检查: 2026-12-26 05:33
+共 4042 篇, 其中 310 篇有代码链接。最后检查: 2026-12-26 11:46
 
 > 欢迎提交 issue 分享论文和代码链接。完整精读与每日精选见仓库首页。
 
@@ -4693,7 +4693,7 @@
 **Hu SOTA Self-adaptive Optimal Transport for Zero-Shot Classification with Multiple Foundation**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Hu_SOTA_Self-adaptive_Optimal_Transport_for_Zero-Shot_Classification_with_Multiple_Foundation_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/Afleve/self-adaptive-Optimal-Transport
 
 **Hu Seeing Clearly Reasoning Confidently Plug-and-Play Remedies for Vision Language Model**
 
@@ -5398,7 +5398,7 @@
 **Ji Revisiting Token Compression for Accelerating ViT-based Sparse Multi-View 3D Object**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Ji_Revisiting_Token_Compression_for_Accelerating_ViT-based_Sparse_Multi-View_3D_Object_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/Mingqj/SEPatch3D
 
 **Ji S2D Sparse to Dense Lifting for 3D Reconstruction with Minimal**
 
@@ -6043,7 +6043,7 @@
 **Ke PixDLM A Dual-Path Multimodal Language Model for UAV Reasoning Segmentation**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Ke_PixDLM_A_Dual-Path_Multimodal_Language_Model_for_UAV_Reasoning_Segmentation_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/XIEFOX/PixDLM
 
 **Ke REACH Explicit Recovery Behavior for Diffusion Policies**
 
@@ -11718,7 +11718,7 @@
 **Qu From Scale to Speed Adaptive Test-Time Scaling for Image Editing**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Qu_From_Scale_to_Speed_Adaptive_Test-Time_Scaling_for_Image_Editing_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/jettbrains/-L-
 
 **Qu It Takes Two A Duet of Periodicity and Directionality for**
 
@@ -13758,7 +13758,7 @@
 **Tu FlashPortrait 6x Faster Infinite Portrait Animation with Adaptive Latent Prediction**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Tu_FlashPortrait_6x_Faster_Infinite_Portrait_Animation_with_Adaptive_Latent_Prediction_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/quymao/FlashPortrait-Pinokio
 
 **Tu Hint2Gen Bridging Understanding and Generation via Code-structured Hints**
 
@@ -15278,7 +15278,7 @@
 **Wu Dynamic Logits Adjustment and Exploration for Test-Time Adaptation in Vision**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Dynamic_Logits_Adjustment_and_Exploration_for_Test-Time_Adaptation_in_Vision_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/whynotcooper/Dynamic-Logits-Adjustment-and-Exploration-for-Test-Time-Adaptation-in-Vision-Language-Models
 
 **Wu Editprint General Digital Image Forensics via Editing Fingerprint with Self-Augmentation**
 
@@ -17628,7 +17628,7 @@
 **Yu Elucidating the SNR-t Bias of Diffusion Probabilistic Models**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Yu_Elucidating_the_SNR-t_Bias_of_Diffusion_Probabilistic_Models_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/AMAP-ML/DCW
 
 **Yu Focal-General Diffusion Model with Semantic Consistent Guidance for Sign Language**
 
