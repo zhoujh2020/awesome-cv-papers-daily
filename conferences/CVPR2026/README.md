@@ -1,6 +1,6 @@
 # CVPR 2026 论文和代码合集
 
-共 4042 篇, 其中 318 篇有代码链接。最后检查: 2026-12-26 17:56
+共 4042 篇, 其中 321 篇有代码链接。最后检查: 2026-12-27 00:11
 
 > 欢迎提交 issue 分享论文和代码链接。完整精读与每日精选见仓库首页。
 
@@ -7368,7 +7368,7 @@
 **Li Do You Have Freestyle Expressive Humanoid Locomotion via Audio Control**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Li_Do_You_Have_Freestyle_Expressive_Humanoid_Locomotion_via_Audio_Control_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/gentlefress/RoboPerform
 
 **Li DreamStyle A Unified Framework for Video Stylization**
 
@@ -9828,7 +9828,7 @@
 **Ma ApET Approximation-Error Guided Token Compression for Efficient VLMs**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Ma_ApET_Approximation-Error_Guided_Token_Compression_for_Efficient_VLMs_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/Maqkccx/ApET
 
 **Ma BA-GS Bayesian Adaptive Gaussian Splatting for SFM-Free 3D Reconstruction**
 
@@ -16083,7 +16083,7 @@
 **Xu BIT Matching-based Bi-directional Interaction Transformation Network for Visible-Infrared Person Re-Identification**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Xu_BIT_Matching-based_Bi-directional_Interaction_Transformation_Network_for_Visible-Infrared_Person_Re-Identification_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/Xuan266/BIT
 
 **Xu Beyond Euclidean Gossip KL-Barycentric Consensus on Heterogeneous and Imbalanced Images**
 
