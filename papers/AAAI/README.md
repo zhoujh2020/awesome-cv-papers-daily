@@ -1,6 +1,6 @@
-# AAAI 论文精选（共 4 篇）
+# AAAI 论文精选（共 3 篇）
 
-> 更新日期: 2026-12-25
+> 更新日期: 2026-12-26
 
 ### 1. CRED: Contrastive Residual Embedding Decoding for Selective Concept Suppression in Large Language Models
 
@@ -22,13 +22,6 @@
 - **单位**: 独立研究者
 - **链接**: [论文](http://arxiv.org/abs/2612.29776v1) | [PDF](https://arxiv.org/pdf/2612.29776v1)
 - **一句话**: 预注册实验：给 LLM 动作门控看智能体自述解释，是否引发相关失败
-
-### 4. Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study
-
-- **作者**: Boyang Yi, Ningning Xu
-- **单位**: 佐治亚大学
-- **链接**: [论文](http://arxiv.org/abs/2612.19294v1) | [PDF](https://arxiv.org/pdf/2612.19294v1)
-- **一句话**: LLM 编译器优化中，Alive2 验收并不能保证循环改写正确，多数被批准的循环改写实为静默错误。
 
 
 ---

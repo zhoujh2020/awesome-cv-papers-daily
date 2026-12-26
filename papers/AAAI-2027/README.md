@@ -1,6 +1,6 @@
 # AAAI 2027 论文精选（共 3 篇）
 
-> 更新日期: 2026-12-25
+> 更新日期: 2026-12-26
 
 ### 1. Beyond Correctness: Benchmarking and Improving API-Level Efficiency in LLM-Generated Code
 
@@ -9,12 +9,12 @@
 - **链接**: [论文](http://arxiv.org/abs/2612.19722v1) | [PDF](https://arxiv.org/pdf/2612.19722v1)
 - **一句话**: 构建EffiAPI基准并提出DOVE-API，度量与优化LLM生成代码的API级效率。
 
-### 2. Evaluating Vulnerability Detector Generalization to AI-Attributed Code in Open-Source Software
+### 2. Did My Agent Email the Right Person? Auditing Recipients in Redacted Agent Logs
 
-- **作者**: Mohammad Farhad, Jack Quinn, Shuvalaxmi Dass
-- **单位**: 路易斯安那大学拉斐特分校计算与信息学院
-- **链接**: [论文](http://arxiv.org/abs/2612.19494v1) | [PDF](https://arxiv.org/pdf/2612.19494v1)
-- **一句话**: 测两个预训练漏洞检测器在AI生成代码上的跨数据集泛化，发现性能大幅下滑。
+- **作者**: Jeffrey Zhou, K. Mani Chandy
+- **单位**: 加州理工学院
+- **链接**: [论文](http://arxiv.org/abs/2612.27678v1) | [PDF](https://arxiv.org/pdf/2612.27678v1)
+- **一句话**: 隐私脱敏后的 agent 日志可能无法区分收件人对错，审计需独立保留权限与提交目的地的证据。
 
 ### 3. StatValidBench: Benchmarking Statistical Conclusion Support in Data Analysis Agents
 
