@@ -1,6 +1,6 @@
 # CVPR 2026 论文和代码合集
 
-共 4042 篇, 其中 321 篇有代码链接。最后检查: 2026-12-27 00:11
+共 4042 篇, 其中 328 篇有代码链接。最后检查: 2026-12-27 06:19
 
 > 欢迎提交 issue 分享论文和代码链接。完整精读与每日精选见仓库首页。
 
@@ -193,7 +193,7 @@
 **An Sketch2CT Multimodal Diffusion for Structure-Aware 3D Medical Volume Generation**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/An_Sketch2CT_Multimodal_Diffusion_for_Structure-Aware_3D_Medical_Volume_Generation_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/Delin-An/Sketch2CT
 
 **Angheben Specificity-aware reinforcement learning for fine-grained open-world classification**
 
@@ -533,12 +533,12 @@
 **Bo Focus on Background Exploring SAMs Potential in Few-shot Medical Image**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Bo_Focus_on_Background_Exploring_SAMs_Potential_in_Few-shot_Medical_Image_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/primebo1/FoB_SAM
 
 **Bo GHPT Real-Time Relightable Gaussian Splatting using Hybrid Path Tracing**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Bo_GHPT_Real-Time_Relightable_Gaussian_Splatting_using_Hybrid_Path_Tracing_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/NWU-VISLAB/GHPT
 
 **Bo Soft Modality-Guided Expert Specialization in MoE-VLMs**
 
@@ -3688,7 +3688,7 @@
 **Gu ULF-Loc Unbiased Landmark Feature for Robust Visual Localization with 3D**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Gu_ULF-Loc_Unbiased_Landmark_Feature_for_Robust_Visual_Localization_with_3D_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/Cyril-gyd/ULF-Loc
 
 **Gu UniMERNet A Universal Network for Real-World Mathematical Expression Recognition**
 
@@ -4628,7 +4628,7 @@
 **Hu HumanNOVA Photorealistic Universal and Rapid 3D Human Avatar Modeling from**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Hu_HumanNOVA_Photorealistic_Universal_and_Rapid_3D_Human_Avatar_Modeling_from_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/HumanNOVA/HumanNOVA
 
 **Hu MASQuant Modality-Aware Smoothing Quantization for Multimodal Large Language Models**
 
@@ -7083,7 +7083,7 @@
 **Li AMap Distilling Future Priors for Ahead-Aware Online HD Map Construction**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Li_AMap_Distilling_Future_Priors_for_Ahead-Aware_Online_HD_Map_Construction_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/BUAA-RickyLi/AMap
 
 **Li ART Articulated Reconstruction Transformer**
 
@@ -7118,7 +7118,7 @@
 **Li Adapting In-context Generation for Enhanced Composed Image Retrieval**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Li_Adapting_In-context_Generation_for_Enhanced_Composed_Image_Retrieval_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/JThuge/DAIG
 
 **Li AeroGS Scale-Aware Gaussian Splatting for Pose-Free Dynamic UAV Scene Reconstruction**
 
