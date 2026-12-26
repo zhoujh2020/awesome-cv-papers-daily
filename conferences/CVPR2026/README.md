@@ -1,6 +1,6 @@
 # CVPR 2026 论文和代码合集
 
-共 4042 篇, 其中 310 篇有代码链接。最后检查: 2026-12-26 11:46
+共 4042 篇, 其中 318 篇有代码链接。最后检查: 2026-12-26 17:56
 
 > 欢迎提交 issue 分享论文和代码链接。完整精读与每日精选见仓库首页。
 
@@ -648,7 +648,7 @@
 **Bulat VISion On Request Enhanced VLLM efficiency with sparse dynamically selected**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Bulat_VISion_On_Request_Enhanced_VLLM_efficiency_with_sparse_dynamically_selected_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/nktkt/paper-2026-03-25-vision-on-request-enhanced-vllm-efficiency-with-sp
 
 **Burgert MotionV2V Editing Motion in a Video**
 
@@ -4303,7 +4303,7 @@
 **He SGDE Self-supervised Geometry Degradation Estimation Framework for Coded Aperture Compressive**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/He_SGDE_Self-supervised_Geometry_Degradation_Estimation_Framework_for_Coded_Aperture_Compressive_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/heyuqiao/SGDE
 
 **He SO3-Equivariant ViT-Adapter for Data-Efficient Zero-Shot Sim-to-Real Indoor Panoramic Depth Estimation**
 
@@ -6773,7 +6773,7 @@
 **Le VisiLock Authorizing Instruction-based Image editing with Dual Score Distillation**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Le_VisiLock_Authorizing_Instruction-based_Image_editing_with_Dual_Score_Distillation_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/Luvata/VisiLock
 
 **Lee A More Word-like Image Tokenization for MLLMs**
 
@@ -7623,7 +7623,7 @@
 **Li Imagine Before Concentration Diffusion-Guided Registers Enhance Partially Relevant Video Retrieval**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Li_Imagine_Before_Concentration_Diffusion-Guided_Registers_Enhance_Partially_Relevant_Video_Retrieval_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/lijun2005/CVPR26-DreamPRVR
 
 **Li InfinityHuman Towards Long-Term Audio-Driven Human Animation**
 
@@ -7798,7 +7798,7 @@
 **Li NeAR Coupled Neural Asset-Renderer Stack**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Li_NeAR_Coupled_Neural_Asset-Renderer_Stack_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/Luh1124/NeAR
 
 **Li Neural Distribution Prior for LiDAR Out-of-Distribution Detection**
 
@@ -11708,7 +11708,7 @@
 **Qu AG-VAS Anchor-Guided Zero-Shot Visual Anomaly Segmentation with Large Multimodal Models**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Qu_AG-VAS_Anchor-Guided_Zero-Shot_Visual_Anomaly_Segmentation_with_Large_Multimodal_Models_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/xiaozhen228/AG-VAS
 
 **Qu Detect Any AI-Counterfeited Text Image**
 
@@ -13783,7 +13783,7 @@
 **Tu TrafficAlign Aligning Large Language Models for Traffic Scenario Generation**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Tu_TrafficAlign_Aligning_Large_Language_Models_for_Traffic_Scenario_Generation_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/TrafficComposer/TrafficAlign
 
 **Turkulainen Cross-View Splatter Feed-Forward View Synthesis with Georeferenced Images**
 
@@ -16113,7 +16113,7 @@
 **Xu Distributed Image Compression with Multimodal Side Information at Extremely Low**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Distributed_Image_Compression_with_Multimodal_Side_Information_at_Extremely_Low_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/Mommqq/MDIC-proj
 
 **Xu Dual-Estimator Decoupling Global and Local Semantic Shift for Drift Compensation**
 
