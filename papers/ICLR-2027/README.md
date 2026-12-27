@@ -1,90 +1,41 @@
-# ICLR 2027 论文精选（共 12 篇）
+# ICLR 2027 论文精选（共 5 篇）
 
-> 更新日期: 2026-12-26
+> 更新日期: 2026-12-27
 
-### 1. Ansight: Answer-Sensitive, Spatially Diverse Visual Token Pruning
+### 1. CooperTrace: Cooperative Multi-Modal End-to-End Motion Prediction via V2X Communication
 
-- **作者**: Peyman Gholami, Robert Xiao, Leonid Sigal
-- **单位**: 不列颠哥伦比亚大学 & Vector Institute for AI
-- **链接**: [论文](http://arxiv.org/abs/2612.29796v1) | [PDF](https://arxiv.org/pdf/2612.29796v1)
-- **一句话**: 以冻结VLM自身答案的Gradient×Activation为监督，蒸馏轻量问题条件选择器，并按区域配额做多样性选token，5%预算保留94.9%性能。
+- **作者**: Bo Wu, Dylan Wong, Jerry Li, Jiachen Li, Hang Qiu
+- **单位**: 加州大学河滨分校 & 南加州大学 & 佐治亚理工学院
+- **链接**: [论文](http://arxiv.org/abs/2612.37560v1) | [PDF](https://arxiv.org/pdf/2612.37560v1)
+- **一句话**: 提出端到端合作多模态运动预测框架CooperTrace，融合V2X、LiDAR与相机并基于跟踪历史预测。
 
-### 2. Can language models forecast inductively?
+### 2. GRACE-Bench: Can Coding Agents Make Game Systems Work Together?
 
-- **作者**: Liv G. d'Aliberti, Lillio Mok, Kate Sieck, Manoel Horta Ribeiro
-- **单位**: 普林斯顿大学 & 丰田研究院
-- **链接**: [论文](http://arxiv.org/abs/2612.33534v1) | [PDF](https://arxiv.org/pdf/2612.33534v1)
-- **一句话**: 通过预测市场与合成环境的行为实验，检验语言模型能否归纳地推断、使用并迁移证据与结果之间的预测关系。
+- **作者**: Weiwei Xu, Yihua Zhu, Hengzhi Ye, Weixu Qiao, Wei Wang 等
+- **单位**: 北京大学 & 阿里巴巴集团 & 北京科技大学
+- **链接**: [论文](http://arxiv.org/abs/2612.34164v1) | [PDF](https://arxiv.org/pdf/2612.34164v1)
+- **一句话**: 提出 GRACE-Bench，用三层可执行检查评测编码智能体能否让游戏各系统协同满足完整需求。
 
-### 3. Evaluating Any-to-Any Instruction Following with Omni-modal Instruction
+### 3. History-Aware and Scope-Constrained Skill Evolution for Coding Agents
 
-- **作者**: Joonki Min, Hyungwook Choi, Jinbae Im, Joonseok Lee
-- **单位**: 首尔大学 & NAVER Cloud AI & KAIST AI
-- **链接**: [论文](http://arxiv.org/abs/2612.36905v1) | [PDF](https://arxiv.org/pdf/2612.36905v1)
-- **一句话**: 提出 OMNI-INSTRUCT 基准，将任意模态指令遵循拆分为指令理解、输出模态路由与条件合规三层来诊断
+- **作者**: Xuyang Zheng, Zhonghao Jiang, Zhongxin Liu, Tao Jiang, Jianfeng Chen 等
+- **单位**: 浙江大学 & 蚂蚁集团
+- **链接**: [论文](http://arxiv.org/abs/2612.28888v1) | [PDF](https://arxiv.org/pdf/2612.28888v1)
+- **一句话**: 提出 EvoGraph：用演化历史图保存技能版本与仓库作用域，约束编码智能体的技能检索与更新。
 
-### 4. ForceWorld: A Force World Simulator with Visual and Force Feedback
+### 4. Intent2Query: From Natural Language Intent to Executable Spatiotemporal Queries for Multi-Agent Trajectory Retrieval
 
-- **作者**: Yefei Chen, Yaxuan Li, Zhongyi Zhou, Junjie Wen, Jinming Li 等
-- **单位**: Current Robotics & 华东师范大学 & 上海大学
-- **链接**: [论文](http://arxiv.org/abs/2612.30334v1) | [PDF](https://arxiv.org/pdf/2612.30334v1)
-- **一句话**: ForceWorld：联合预测多视角视频与双臂关节力矩的世界模型，用于力感知策略的闭环评估。
+- **作者**: Xia Wang, Ziyan An, Meiyi Ma, Jonathan Sprinkle
+- **单位**: 范德堡大学
+- **链接**: [论文](http://arxiv.org/abs/2612.36222v1) | [PDF](https://arxiv.org/pdf/2612.36222v1)
+- **一句话**: 把自然语言意图编译为STL支撑的时空查询程序,在驾驶数据中可验证地检索多智能体轨迹。
 
-### 5. KKT-DPO: Direct Preference Optimization with Optimality-Derived Per-Prompt $β$
-
-- **作者**: Minming Ye, Chen Yang, Pengbo Zhang, Yue Liu
-- **单位**: 上海交通大学 & 阿里巴巴(高德)
-- **链接**: [论文](http://arxiv.org/abs/2612.30260v1) | [PDF](https://arxiv.org/pdf/2612.30260v1)
-- **一句话**: 把 DPO 的 β 看作逐 prompt KL 约束的拉格朗日乘子,由 KKT 条件导出 β_i∝奖励标准差,并提出 KKT-DPO
-
-### 6. MANTA: Information-Adaptive Context Compression via Matryoshka Tokens and Tolerance-Conditioned Allocation
-
-- **作者**: Jianhan Liao, Fanhu Zeng, Yu Bao, Yikang Li
-- **单位**: 上海创智学院 & 复旦大学 & 帝国理工学院
-- **链接**: [论文](http://arxiv.org/abs/2612.32455v1) | [PDF](https://arxiv.org/pdf/2612.32455v1)
-- **一句话**: 用Matryoshka tokens与容忍度条件分配器,实现按内容自适应的上下文压缩
-
-### 7. PhyMem: Retrieved Predictive Memories for Physically Plausible Video Generation
-
-- **作者**: Tianyi Li, Zhengyu Fang, Xiaoge Zhang, Kaiyu Tang, Huiyuan Chen 等
-- **单位**: 凯斯西储大学 & 德州农工大学
-- **链接**: [论文](http://arxiv.org/abs/2612.38532v1) | [PDF](https://arxiv.org/pdf/2612.38532v1)
-- **一句话**: PhyMem：用检索到的真实视频的V-JEPA2预测表示作为键值与值记忆，引导冻结的视频扩散模型生成物理上更合理的视频。
-
-### 8. Query-Free Adversarial Face Generation via Reference-Conditioned Composition
-
-- **作者**: Chanwoo Hwang, Seunghun Paik, Changjin Kim, Jae Hong Seo
-- **单位**: 汉阳大学
-- **链接**: [论文](http://arxiv.org/abs/2612.38662v1) | [PDF](https://arxiv.org/pdf/2612.38662v1)
-- **一句话**: 无查询条件下，按参考相似度组合目标属性类图库表示，生成改变种族/性别仍被接受的人脸
-
-### 9. ReTranDrive: A Reinforced Transition-Aware Framework for Vision-Language-Action Autonomous Driving
-
-- **作者**: Rongjing Wang, Ji Song, Hao Chen, Yanghui Lin, Liang Zheng 等
-- **单位**: 华东理工大学 & Afari Intelligent Drive
-- **链接**: [论文](http://arxiv.org/abs/2612.38559v1) | [PDF](https://arxiv.org/pdf/2612.38559v1)
-- **一句话**: 把驾驶规划的优化目标从单帧轨迹质量改为相邻两帧计划之间的转换一致性, 用可微项与强化奖励落地。
-
-### 10. Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers
+### 5. Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers
 
 - **作者**: Henry R. Ehrenberg, Vincent Sunn Chen, Austin W. Hanjie, Gabriel Orlanski, Devjeet Raj Roy 等
 - **单位**: Snorkel AI & 普林斯顿大学 & 威斯康星大学麦迪逊分校
 - **链接**: [论文](http://arxiv.org/abs/2612.35119v1) | [PDF](https://arxiv.org/pdf/2612.35119v1)
 - **一句话**: 提出 Senior SWE-bench：用自适应验证代理与品味评审，对欠指定任务做行为与质量双重打分。
-
-### 11. SonoArena: Formulating and Benchmarking Agentic Decision-Making in Ultrasound Examination
-
-- **作者**: Anjie Le, Zhiyuan Zhu, Can Peng, Jacques Souquet, Xin Yang 等
-- **单位**: 牛津大学 & 深圳大学 & eSonic Imaging
-- **链接**: [论文](http://arxiv.org/abs/2612.30897v1) | [PDF](https://arxiv.org/pdf/2612.30897v1)
-- **一句话**: 将超声检查建模为 POMDP,提出交互式基准 SonoArena,评测 24 种 LLM 策略的采集与报告决策。
-
-### 12. W$^4$Mem: Relevance, Reliability, and Timing for Long-Horizon Video World Memory
-
-- **作者**: Bonan Ding, Abdelrahman M. Shaker, Mubarak Shah, Salman Khan, Fahad Shahbaz Khan
-- **单位**: 穆罕默德·本·扎耶德人工智能大学（MBZUAI）& 中佛罗里达大学 & 林雪平大学
-- **链接**: [论文](http://arxiv.org/abs/2612.35621v1) | [PDF](https://arxiv.org/pdf/2612.35621v1)
-- **一句话**: W4Mem从相关性、可靠性与时机三方面组织长时视频世界记忆，提升长程场景一致性与推理效率。
 
 
 ---
