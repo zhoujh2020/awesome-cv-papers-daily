@@ -1,6 +1,6 @@
 # CVPR 2026 论文和代码合集
 
-共 4042 篇, 其中 345 篇有代码链接。最后检查: 2026-12-28 01:39
+共 4042 篇, 其中 346 篇有代码链接。最后检查: 2026-12-28 07:56
 
 > 欢迎提交 issue 分享论文和代码链接。完整精读与每日精选见仓库首页。
 
@@ -7498,7 +7498,7 @@
 **Li FlowDirector Training-Free Flow Steering for Precise Text-to-Video Editing**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Li_FlowDirector_Training-Free_Flow_Steering_for_Precise_Text-to-Video_Editing_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/Westlake-AGI-Lab/FlowDirector
 
 **Li FoleyDesigner Immersive Stereo Foley Generation with Precise Spatio-Temporal Alignment for**
 
