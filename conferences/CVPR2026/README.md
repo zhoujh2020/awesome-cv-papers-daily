@@ -1,6 +1,6 @@
 # CVPR 2026 论文和代码合集
 
-共 4042 篇, 其中 334 篇有代码链接。最后检查: 2026-12-27 13:05
+共 4042 篇, 其中 340 篇有代码链接。最后检查: 2026-12-27 19:20
 
 > 欢迎提交 issue 分享论文和代码链接。完整精读与每日精选见仓库首页。
 
@@ -4383,7 +4383,7 @@
 **He VideoSSR Video Self-Supervised Reinforcement Learning**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/He_VideoSSR_Video_Self-Supervised_Reinforcement_Learning_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/lcqysl/VideoSSR
 
 **He VisPlay Self-Evolving Vision-Language Models**
 
@@ -6403,7 +6403,7 @@
 **Ko Diffusion-Based sRGB Real Noise Generation via Prompt-Driven Noise Representation Learning**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Ko_Diffusion-Based_sRGB_Real_Noise_Generation_via_Prompt-Driven_Noise_Representation_Learning_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/JK-the-Ko/PNG
 
 **Ko MoE-GRPO Optimizing Mixture-of-Experts via Reinforcement Learning in Vision-Language Models**
 
@@ -7398,7 +7398,7 @@
 **Li DynamicTree Interactive Real Tree Animation via Sparse Voxel Spectrum**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Li_DynamicTree_Interactive_Real_Tree_Animation_via_Sparse_Voxel_Spectrum_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/Iron-LYK/DynamicTree
 
 **Li DynamicsBoost Dynamic Plausible Video Generation via Annotation-Free Continuation Preference Optimization**
 
@@ -7453,7 +7453,7 @@
 **Li ElasticFormer Detecting Objects in HRW Shots via Elastic Computing Vision**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Li_ElasticFormer_Detecting_Objects_in_HRW_Shots_via_Elastic_Computing_Vision_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/Purecoo00/ElasticFormer
 
 **Li Eliminate Distance Differences Induced by Backdoor Attacks Layer-Selective Training and**
 
@@ -7853,7 +7853,7 @@
 **Li PROMPTMINER Black-Box Prompt Stealing against Text-to-Image Generative Models via Reinforcement**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Li_PROMPTMINER_Black-Box_Prompt_Stealing_against_Text-to-Image_Generative_Models_via_Reinforcement_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/aaFrostnova/PromptMiner
 
 **Li Particulate Feed-Forward 3D Object Articulation**
 
@@ -15498,7 +15498,7 @@
 **Wu Scan Clusters Not Pixels A Cluster-Centric Paradigm for Efficient Ultra-high-definition**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Scan_Clusters_Not_Pixels_A_Cluster-Centric_Paradigm_for_Efficient_Ultra-high-definition_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/5chen/C2SSM
 
 **Wu See Further Think Deeper Advancing VLMs Reasoning Ability with Low-level**
 
