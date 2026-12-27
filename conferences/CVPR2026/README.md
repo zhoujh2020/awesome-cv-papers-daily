@@ -1,6 +1,6 @@
 # CVPR 2026 论文和代码合集
 
-共 4042 篇, 其中 340 篇有代码链接。最后检查: 2026-12-27 19:20
+共 4042 篇, 其中 345 篇有代码链接。最后检查: 2026-12-28 01:39
 
 > 欢迎提交 issue 分享论文和代码链接。完整精读与每日精选见仓库首页。
 
@@ -9543,7 +9543,7 @@
 **Lu Seeing through boxes Non-Line-of-Sight 3D Reconstruction from Radar Signals**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Lu_Seeing_through_boxes_Non-Line-of-Sight_3D_Reconstruction_from_Radar_Signals_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/VictorLlu/GeRaF-SENS
 
 **Lu SegCompass Exploring Interpretable Alignment with Sparse Autoencoders for Enhanced Reasoning**
 
@@ -9763,7 +9763,7 @@
 **Lv PhysGM Large Physical Gaussian Model for Feed-Forward 4D Synthesis**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Lv_PhysGM_Large_Physical_Gaussian_Model_for_Feed-Forward_4D_Synthesis_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/Hihixiaolv/PhysGM
 
 **Lv Robo-SGG Exploiting Layout-Oriented Normalization and Restitution Can Improve Robust Scene**
 
@@ -15438,7 +15438,7 @@
 **Wu PS-SR Pseudo-Single-Step Video Super-Resolution via Speculative Diffusion**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Wu_PS-SR_Pseudo-Single-Step_Video_Super-Resolution_via_Speculative_Diffusion_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/HiDream-ai/PS-SR
 
 **Wu PhyGaP Physically-Grounded Gaussians with Polarization Cues**
 
@@ -16368,7 +16368,7 @@
 **Xu SelfHVD Self-Supervised Handheld Video Deblurring**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Xu_SelfHVD_Self-Supervised_Handheld_Video_Deblurring_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/cshonglei/SelfHVD
 
 **Xu SemLayer Semantic-aware Generative Segmentation and Layer Construction for Abstract Icons**
 
@@ -16448,7 +16448,7 @@
 **Xu Vision-Language Attribute Disentanglement and Reinforcement for Lifelong Person Re-Identification**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Vision-Language_Attribute_Disentanglement_and_Reinforcement_for_Lifelong_Person_Re-Identification_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/zhoujiahuan1991/CVPR2026-VLADR
 
 **Xu W2W Language-Model-Based Trajectory Prediction with Reinforcement Learning**
 
