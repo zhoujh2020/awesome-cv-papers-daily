@@ -1,6 +1,6 @@
 # CVPR 2026 论文和代码合集
 
-共 4042 篇, 其中 328 篇有代码链接。最后检查: 2026-12-27 06:19
+共 4042 篇, 其中 334 篇有代码链接。最后检查: 2026-12-27 13:05
 
 > 欢迎提交 issue 分享论文和代码链接。完整精读与每日精选见仓库首页。
 
@@ -3643,7 +3643,7 @@
 **Gu Cycle-Consistent Tuning for Layered Image Decomposition**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Gu_Cycle-Consistent_Tuning_for_Layered_Image_Decomposition_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/edward3862/ImgDecom
 
 **Gu Fourier Angle Alignment for Oriented Object Detection in Remote Sensing**
 
@@ -4318,7 +4318,7 @@
 **He Structural Graph Probing of Vision-Language Models**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/He_Structural_Graph_Probing_of_Vision-Language_Models_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/he-h/vlm-graph-probing
 
 **He StyleDoctor Towards Specialist Reward Model for Style-centric Generation Tasks**
 
@@ -7963,7 +7963,7 @@
 **Li RemedyGS Defend 3D Gaussian Splatting Against Computation Cost Attacks**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Li_RemedyGS_Defend_3D_Gaussian_Splatting_Against_Computation_Cost_Attacks_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/Polly-LYP/RemedyGS
 
 **Li Rethinking Knowledge Transfer in Image Quality Assessment A Perceptual Preference**
 
@@ -7998,7 +7998,7 @@
 **Li SD-FSMIS Adapting Stable Diffusion for Few-Shot Medical Image Segmentation**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Li_SD-FSMIS_Adapting_Stable_Diffusion_for_Few-Shot_Medical_Image_Segmentation_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/Galaxy-Knight-Lee/SD-FSMIS
 
 **Li SG-LoRA Semantic-guided LoRA Parameters Generation**
 
@@ -8068,7 +8068,7 @@
 **Li SpaceDrive Infusing Spatial Awareness into VLM-based Autonomous Driving**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Li_SpaceDrive_Infusing_Spatial_Awareness_into_VLM-based_Autonomous_Driving_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/zhenghao2519/SpaceDrive
 
 **Li SparVAR Exploring Sparsity in Visual AutoRegressive Modeling for Training-Free Acceleration**
 
@@ -17673,7 +17673,7 @@
 **Yu OMoBlur An Object Motion Blur Dataset and Benchmark for Real-World**
 
 - Paper: https://openaccess.thecvf.com/content/CVPR2026/html/Yu_OMoBlur_An_Object_Motion_Blur_Dataset_and_Benchmark_for_Real-World_CVPR_2026_paper.html
-- Code:
+- Code: https://github.com/yudingchuan/OMDNet
 
 **Yu OmniFood8K Single-Image Nutrition Estimation via Hierarchical Frequency-Aligned Fusion**
 
