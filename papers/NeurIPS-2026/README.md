@@ -1,48 +1,20 @@
-# NeurIPS 2026 论文精选（共 6 篇）
+# NeurIPS 2026 论文精选（共 2 篇）
 
-> 更新日期: 2026-12-27
+> 更新日期: 2026-12-28
 
-### 1. Actions Without Reasons: Filling the Reasoning Gap in a Large-Scale Public Dataset of Real Coding-Agent Trajectories
+### 1. Cell-RSI: Recursive Self-Improvement Agents for Cell State Evolution in Embryo Development
 
-- **作者**: Qin Wang, Afsoun Owji, Hang Yin, Guangyi Liu
-- **单位**: PublicAI & Phala Cloud & IFM, MBZUAI
-- **链接**: [论文](http://arxiv.org/abs/2612.02919v1) | [PDF](https://arxiv.org/pdf/2612.02919v1)
-- **一句话**: 发布真实编码智能体轨迹集，并提出基于动作类型合成缺失推理的方法。
+- **作者**: Yang Liu, He Wang, Qianqian Xu, Peisong Wen, Siran Dai 等
+- **单位**: 中国科学院大学 & 中科院计算技术研究所 & 北京大学第三医院
+- **链接**: [论文](http://arxiv.org/abs/2612.32220v1) | [PDF](https://arxiv.org/pdf/2612.32220v1)
+- **一句话**: Cell-RSI让单个智能体扮演执行、验证、监控三角色递归改进胚胎细胞状态模型,验证生物约束后拒绝有害更新,获虚拟胚胎挑战赛Agent赛道第一。
 
-### 2. From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM
+### 2. Soteria: Formally Verified Planning with Runtime Enforcement for Safe LLM Agents
 
-- **作者**: Jun Yang, Wei Zhang, Kexin Pei, Shyam Ramji
-- **单位**: 芝加哥大学 & IBM
-- **链接**: [论文](http://arxiv.org/abs/2612.16993v1) | [PDF](https://arxiv.org/pdf/2612.16993v1)
-- **一句话**: 专家架构、AI 起草证明、人工审计：给 nano-vLLM 加上可验证的 MoE 推理支持，端到端最高提速 1.43×。
-
-### 3. Red-Teaming the Grader: Mutation-Validated Constraint Checking for Tool-Agent Benchmarks
-
-- **作者**: Junha Jang
-- **单位**: Someple Inc.
-- **链接**: [论文](http://arxiv.org/abs/2612.25276v1) | [PDF](https://arxiv.org/pdf/2612.25276v1)
-- **一句话**: 对NLE-Bench评分器做变异审计，揭示错误结果混入通过项，并提出复检建议。
-
-### 4. SiliconEye: A Multi-modal Understanding Benchmark for Hardware Design
-
-- **作者**: Sriram Ranga, Mehmet Anil Korkmaz, Aneesh Bendale, Pranav Lakshminarayan, Anupam Chattopadhyay 等
-- **单位**: 南洋理工大学 & Chipforge & imec
-- **链接**: [论文](http://arxiv.org/abs/2612.09904v1) | [PDF](https://arxiv.org/pdf/2612.09904v1)
-- **一句话**: SiliconEye 构建多模态硬件设计理解基准，评测模型对论文电路图的解读能力。
-
-### 5. SpecBridge: Learning Natural-Language Formalization Plans for the Formal Specification Synthesis Task
-
-- **作者**: Wenjie Zhang, Yun Lin, Zining He, Meiqi Wu, Jin Song Dong
-- **单位**: 新加坡国立大学 & 上海交通大学
-- **链接**: [论文](http://arxiv.org/abs/2612.01482v1) | [PDF](https://arxiv.org/pdf/2612.01482v1)
-- **一句话**: SpecBridge学习自然语言形式化计划，将自然语言需求合成为Lean规范，提升性能与迁移性。
-
-### 6. sudo L7: Can Coding Agents Act Like Staff Engineers?
-
-- **作者**: Nick Heiner, Ian Niebres, Nick Robin, Ryan McWhorter, Omar Alrifai 等
-- **单位**: Surge AI
-- **链接**: [论文](http://arxiv.org/abs/2611.30517v3) | [PDF](https://arxiv.org/pdf/2611.30517v3)
-- **一句话**: sudo L7基准评估编码agent能否像staff工程师，最强模型仅通过约半数尝试。
+- **作者**: Mike He, Ankush Desai, Sharad Malik, Aarti Gupta
+- **单位**: 普林斯顿大学 & Snowflake
+- **链接**: [论文](http://arxiv.org/abs/2611.17880v1) | [PDF](https://arxiv.org/pdf/2611.17880v1)
+- **一句话**: 先静态验证分层计划，再运行时拦截违规调用，让LLM智能体兼顾安全与任务完成
 
 
 ---
