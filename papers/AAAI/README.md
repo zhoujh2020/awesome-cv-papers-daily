@@ -1,41 +1,34 @@
-# AAAI 论文精选（共 5 篇）
+# AAAI 论文精选（共 4 篇）
 
-> 更新日期: 2026-12-27
+> 更新日期: 2026-12-29
 
-### 1. GeoCodeBench: A Real-World Benchmark for Geospatial Code Generation
+### 1. Enhancing Visually Grounded Reasoning Through Counterfactual Cross-View Policy Optimization
 
-- **作者**: Hao Zhou, Quanjun Zhang, Jingzhou Chen, Weifeng Sun, Liang Xiao
-- **单位**: 南京理工大学 & 新加坡管理大学
-- **链接**: [论文](http://arxiv.org/abs/2612.12374v2) | [PDF](https://arxiv.org/pdf/2612.12374v2)
-- **一句话**: 提出GeoCodeBench基准，评测11个LLM与2个agent框架，最佳配置正确率仍低于58%。
+- **作者**: Xiao Chen, Wenhao Gao, Zheng Yang, Caixia Yuan, Fangxiang Feng 等
+- **单位**: 北京邮电大学 & 理想汽车
+- **链接**: [论文](http://arxiv.org/abs/2612.10549v1) | [PDF](https://arxiv.org/pdf/2612.10549v1)
+- **一句话**: 用反事实成对视图让视觉依赖可被奖励识别, 并提出CXPO优化方法。
 
-### 2. Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent
+### 2. MariBench: Benchmarking LLM Agents for Maritime Operational Judgment over Raw AIS Data
 
-- **作者**: Amit Singh Bhatti, Vishal Vaddina
-- **单位**: Phi Labs & Quantiphi
-- **链接**: [论文](http://arxiv.org/abs/2612.06816v1) | [PDF](https://arxiv.org/pdf/2612.06816v1)
-- **一句话**: 步数限制榜单可能选错编码智能体，停止状态评分可纠正排序。
+- **作者**: He Lu, Zhiren Gong, Fuyao Zhang, Tianbing Xia, Yufan Huang 等
+- **单位**: 南洋理工大学
+- **链接**: [论文](http://arxiv.org/abs/2612.12986v1) | [PDF](https://arxiv.org/pdf/2612.12986v1)
+- **一句话**: 提出 MariBench：首个基于原始 AIS 的交互式海事判断基准，发现模型在证据充足时过度升级误报。
 
-### 3. Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates
+### 3. Too Perfect to Be Human: Detecting LLM Contamination in Survey Open-Ends Depends on Respondent Satisficing
 
-- **作者**: Mariyam Mohamed Ayoob
-- **单位**: 独立研究者
-- **链接**: [论文](http://arxiv.org/abs/2612.29776v1) | [PDF](https://arxiv.org/pdf/2612.29776v1)
-- **一句话**: 预注册实验：给 LLM 动作门控看智能体自述解释，是否引发相关失败
+- **作者**: Mao Li
+- **单位**: 密歇根大学 & 香港中文大学(深圳)
+- **链接**: [论文](http://arxiv.org/abs/2612.09082v1) | [PDF](https://arxiv.org/pdf/2612.09082v1)
+- **一句话**: 调查开放题的LLM检测信号实为填答者的努力程度, 检测器缺乏可部署的工作点
 
-### 4. Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study
+### 4. TranSMT: Joint Semantic Reasoning for String Transformation Constraints
 
-- **作者**: Boyang Yi, Ningning Xu
-- **单位**: 佐治亚大学
-- **链接**: [论文](http://arxiv.org/abs/2612.19294v1) | [PDF](https://arxiv.org/pdf/2612.19294v1)
-- **一句话**: LLM 编译器优化中，Alive2 验收并不能保证循环改写正确，多数被批准的循环改写实为静默错误。
-
-### 5. Social Lens: Simulating and Benchmarking the Social Behavior of Language Models in Social Deduction Games
-
-- **作者**: Rishabh Patil, Nitesh Sarode, Pritish Uplavikar, Shubham Chakrawar
-- **单位**: 独立研究(Independent Research)
-- **链接**: [论文](http://arxiv.org/abs/2612.38043v1) | [PDF](https://arxiv.org/pdf/2612.38043v1)
-- **一句话**: 开源平台 Social Lens 用社交推理游戏中的私有信念问卷基准评测多个模型的社会行为
+- **作者**: Rui Han, Jiangnan Li, Ziheng Wang, Fuqi Jia, Feifei Ma 等
+- **单位**: 中科院软件所 & 中科院大学
+- **链接**: [论文](http://arxiv.org/abs/2612.09621v1) | [PDF](https://arxiv.org/pdf/2612.09621v1)
+- **一句话**: TranSMT以带守卫的语义合约，跨多条替换路径联合推理，在DPLL(T)中组合局部语义以暴露长距离矛盾。
 
 
 ---
