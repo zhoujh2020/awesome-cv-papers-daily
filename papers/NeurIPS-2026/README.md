@@ -1,13 +1,13 @@
 # NeurIPS 2026 论文精选（共 1 篇）
 
-> 更新日期: 2026-12-30
+> 更新日期: 2026-12-31
 
-### 1. Soteria: Formally Verified Planning with Runtime Enforcement for Safe LLM Agents
+### 1. Failure-Driven Flywheel
 
-- **作者**: Mike He, Ankush Desai, Sharad Malik, Aarti Gupta
-- **单位**: 普林斯顿大学 & Snowflake
-- **链接**: [论文](http://arxiv.org/abs/2611.17880v1) | [PDF](https://arxiv.org/pdf/2611.17880v1)
-- **一句话**: 先静态验证分层计划，再运行时拦截违规调用，让LLM智能体兼顾安全与任务完成
+- **作者**: Heliang Pu, Yeyi Chen, Yunpeng Xiong, Hao Yin, Dong Huang 等
+- **单位**: FMC3 Robotic Service GmbH & 上海交通大学 & 中国人民大学
+- **链接**: [论文](http://arxiv.org/abs/2612.46009v1) | [PDF](https://arxiv.org/pdf/2612.46009v1)
+- **一句话**: 以失败驱动三层飞轮迭代修订数据、训练与执行，在RoboSynChallenge 2026官方仿真与真机两轮均获第一。
 
 
 ---
