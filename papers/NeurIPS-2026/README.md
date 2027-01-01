@@ -1,13 +1,13 @@
 # NeurIPS 2026 论文精选（共 1 篇）
 
-> 更新日期: 2026-12-31
+> 更新日期: 2027-01-01
 
-### 1. Failure-Driven Flywheel
+### 1. Interpreting Coding Agents Through Their Behavioral Trajectories
 
-- **作者**: Heliang Pu, Yeyi Chen, Yunpeng Xiong, Hao Yin, Dong Huang 等
-- **单位**: FMC3 Robotic Service GmbH & 上海交通大学 & 中国人民大学
-- **链接**: [论文](http://arxiv.org/abs/2612.46009v1) | [PDF](https://arxiv.org/pdf/2612.46009v1)
-- **一句话**: 以失败驱动三层飞轮迭代修订数据、训练与执行，在RoboSynChallenge 2026官方仿真与真机两轮均获第一。
+- **作者**: Ibragim Badertdinov, Alexander Golubev
+- **单位**: Nebius
+- **链接**: [论文](http://arxiv.org/abs/2611.17440v1) | [PDF](https://arxiv.org/pdf/2611.17440v1)
+- **一句话**: 用规则解析器把14万条编码智能体轨迹归一为高层动作，揭示相同解决率下的行为差异。
 
 
 ---
